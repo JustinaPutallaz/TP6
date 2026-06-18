@@ -1,0 +1,82 @@
+[
+    {
+        "nombre": "Antena Centro",
+        "estado": "Activa",
+        "rssi": -72,
+        "throughput": 85,
+        "temperatura": 38,
+        "disponibilidad": 99
+    },
+    {
+        "nombre": "Antena Norte",
+        "estado": "Activa",
+        "rssi": -68,
+        "throughput": 92,
+        "temperatura": 35,
+        "disponibilidad": 98
+    },
+    {
+        "nombre": "Antena Sur",
+        "estado": "Alerta",
+        "rssi": -90,
+        "throughput": 40,
+        "temperatura": 45,
+        "disponibilidad": 85
+    },
+    {
+        "nombre": "Antena Oeste",
+        "estado": "Fuera de servicio",
+        "rssi": -110,
+        "throughput": 0,
+        "temperatura": 52,
+        "disponibilidad": 0
+    },
+    {
+        "nombre": "Antena Este",
+        "estado": "Activa",
+        "rssi": -70,
+        "throughput": 88,
+        "temperatura": 36,
+        "disponibilidad": 97
+    },
+    {
+        "nombre": "Antena Parque",
+        "estado": "Activa",
+        "rssi": -75,
+        "throughput": 80,
+        "temperatura": 39,
+        "disponibilidad": 96
+    },
+    {
+        "nombre": "Antena Industrial",
+        "estado": "Alerta",
+        "rssi": -95,
+        "throughput": 35,
+        "temperatura": 47,
+        "disponibilidad": 82
+    },
+    {
+        "nombre": "Antena Aeropuerto",
+        "estado": "Activa",
+        "rssi": -69,
+        "throughput": 90,
+        "temperatura": 34,
+        "disponibilidad": 99
+    },
+    {
+        "nombre": "Antena Puerto",
+        "estado": "Alerta",
+        "rssi": -88,
+        "throughput": 50,
+        "temperatura": 43,
+        "disponibilidad": 84
+    },
+    {
+        "nombre": "Antena Hospital",
+        "estado": "Fuera de servicio",
+        "rssi": -115,
+        "throughput": 0,
+        "temperatura": 55,
+        "disponibilidad": 0
+    }
+]
